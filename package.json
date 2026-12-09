@@ -1,0 +1,8 @@
+{
+  "name": "secret-chat-blue",
+  "version": "1.0.0",
+  "description": "Retro internet-core blue secret chat with image upload and drawing mini-game",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2", "express-session": "^1.18.1", "multer": "^1.4.5-lts.1"}
+}

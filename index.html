@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#168bff"><title>secret_chat ♡</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="sparkle s1">✦</div><div class="sparkle s2">♡</div><div class="sparkle s3">✧</div>
+<div class="desktop-icons"><div class="desk-icon"><span>▣</span>My PC</div><div class="desk-icon"><span>📁</span>Chat</div><div class="desk-icon"><span>♧</span>Trash</div></div>
+<header class="browser window">
+  <div class="titlebar"><span>🐱 secret_chat ♡</span><div class="win-controls"><button>−</button><button>□</button><button>×</button></div></div>
+  <nav class="browser-menu">File　 Edit　 View　 Favorites　 Help</nav>
+  <div class="address"><span>←</span><span>→</span><span>⌂</span><div>🌐 https://secret-chat.example ♡</div><span>↻</span></div>
+</header>
+<main class="layout">
+<section class="chat-window window">
+  <div class="titlebar"><span>💙 secret_chat ♡</span><div class="win-controls"><button>−</button><button>□</button><button>×</button></div></div>
+  <div class="chat-content">
+    <div class="welcome">💙 Chat room has been opened! 💙</div>
+    <div id="messages" class="messages"></div>
+  </div>
+  <form id="sendForm" class="composer">
+    <button type="button" id="emojiBtn" class="square" title="emoji">☺</button>
+    <label class="square attach" title="Attach image">▧<input id="imageInput" type="file" accept="image/png,image/jpeg,image/gif,image/webp"></label>
+    <input id="messageInput" maxlength="1000" placeholder="メッセージを入力… ♡" autocomplete="off">
+    <button class="send" type="submit">Send ♡</button>
+  </form>
+</section>
+<aside class="side">
+  <section class="window attach-window">
+    <div class="titlebar"><span>▧ Attach Image</span><button class="x">×</button></div>
+    <div class="panel"><p>画像をチャットに添付しよう ♡</p><label class="file-button">ファイルを選択<input id="sideImageInput" type="file" accept="image/png,image/jpeg,image/gif,image/webp"></label><span id="fileName">選択されていません</span><button id="uploadBtn" class="wide">Upload ♡</button><small>PNG / JPG / GIF / WEBP・5MBまで</small></div>
+  </section>
+  <section class="window draw-window">
+    <div class="titlebar"><span>✎ Drawing Game</span><button class="x">×</button></div>
+    <div class="drawing-area"><canvas id="canvas" width="420" height="260" aria-label="お絵描きキャンバス"></canvas></div>
+    <div class="draw-tools"><div class="palette"><button data-color="#087cff" class="color active"></button><button data-color="#5148e5" class="color"></button><button data-color="#e78bff" class="color"></button><button data-color="#43d7f4" class="color"></button><button data-color="#ffffff" class="color"></button></div><button id="eraser" title="消しゴム">▱</button><button id="clear" title="クリア">♲</button></div>
+    <div class="draw-actions"><button id="saveDrawing" class="wide">Save Drawing ♡</button><button id="drawPrompt">お題 ✧</button></div><p id="prompt" class="prompt">お題：好きなものを描こう！</p>
+  </section>
+  <div class="popup window"><div class="titlebar"><span>♡ Notepad</span><button class="x">×</button></div><p>I ♡ YOU<br>you're really cute<br>don't let anyone tell you otherwise!</p><button>OK</button></div>
+</aside>
+</main>
+<footer class="taskbar"><button class="start">🪟 Start</button><button class="task">▣ secret_chat ♡</button><div class="tray">▮▮▮　<span id="clock">20:20</span></div></footer>
+
+<div id="login" class="modal">
+ <div class="login-box window"><div class="titlebar"><span>🔐 secret_chat — login</span></div><div class="login-inner"><div class="pixel-heart">♡</div><h1>Welcome to<br><span>secret_chat</span></h1><p>パスワードを入力して入室してね ✧</p><form id="loginForm"><input id="password" type="password" placeholder="password…" required><button class="send">ENTER ♡</button></form><p id="loginError" class="error"></p><small>ヒント：管理者から受け取った合言葉</small></div></div>
+</div>
+<script src="/app.js"></script>
+</body></html>
